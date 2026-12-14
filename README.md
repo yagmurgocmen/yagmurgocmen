@@ -38,8 +38,9 @@ Some of my testing work is maintained in private repositories. The public projec
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-475569?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
-Additional experience with C, PHP, HTML, and CSS.
+Additional experience with PHP, HTML, and CSS.
 
 ---
 
